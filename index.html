@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Shareya Islam — DEVELOPER | Python & Web Developer</title>
+<meta name="description" content="Professional portfolio of Shareya Islam, DEVELOPER and Freelancer. Python, HTML, CSS, JavaScript, automation, web scraping, bots, APIs and AI voice tools." />
+<style>
+  :root{--bg:#0b1020;--card:#141a30;--card2:#1a2140;--text:#eef1ff;--muted:#aab3d6;--accent:#00c853;--accent2:#00b0ff;--radius:18px}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;background:radial-gradient(1000px 500px at 80% -10%,#123a2a 0,transparent 60%),radial-gradient(900px 500px at -10% 20%,#102a4d 0,transparent 55%),var(--bg);color:var(--text);line-height:1.65}
+  a{color:var(--accent2);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;z-index:10;backdrop-filter:blur(10px);background:rgba(11,16,32,.82);border-bottom:1px solid rgba(255,255,255,.08)}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;flex-wrap:wrap;gap:10px}
+  .logo{font-weight:800;font-size:1.15rem;color:var(--text)}
+  .logo span{color:var(--accent)}
+  .links{display:flex;gap:18px;flex-wrap:wrap}
+  .links a{color:var(--muted);font-weight:600}
+  .links a:hover{color:var(--text);text-decoration:none}
+  .hero{padding:84px 0 64px;text-align:center}
+  .avatar{width:132px;height:132px;border-radius:50%;border:4px solid var(--accent);box-shadow:0 0 0 8px rgba(0,200,83,.15),0 18px 40px rgba(0,0,0,.45)}
+  .badge{display:inline-block;margin:20px 0 8px;padding:6px 16px;border:1px solid rgba(0,200,83,.55);border-radius:999px;color:var(--accent);font-weight:700;letter-spacing:2px;font-size:.85rem}
+  h1{font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.12}
+  h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .typing{font-size:clamp(1.05rem,3vw,1.4rem);color:var(--muted);min-height:1.8em;margin-top:12px;font-weight:600}
+  .cursor{display:inline-block;width:3px;height:1em;background:var(--accent);vertical-align:-2px;animation:blink 1s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+  .hero p.lead{max-width:720px;margin:16px auto 0;color:var(--muted);font-size:1.08rem}
+  .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+  .btn{display:inline-block;padding:13px 28px;border-radius:999px;font-weight:700;transition:transform .2s,box-shadow .2s}
+  .btn:hover{transform:translateY(-3px);text-decoration:none}
+  .btn.primary{background:linear-gradient(90deg,var(--accent),#00e676);color:#04150a;box-shadow:0 10px 26px rgba(0,200,83,.35)}
+  .btn.ghost{border:1px solid rgba(255,255,255,.28);color:var(--text)}
+  section{padding:56px 0}
+  h2{font-size:clamp(1.7rem,4vw,2.3rem);text-align:center;margin-bottom:8px}
+  h2 span{color:var(--accent)}
+  .sub{text-align:center;color:var(--muted);max-width:680px;margin:0 auto 36px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+  .card{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid rgba(255,255,255,.08);border-radius:var(--radius);padding:26px;transition:transform .25s,border-color .25s}
+  .card:hover{transform:translateY(-6px);border-color:rgba(0,200,83,.55)}
+  .card .icon{font-size:2rem}
+  .card h3{margin:10px 0 8px;font-size:1.18rem}
+  .card p{color:var(--muted)}
+  .tags{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+  .tag{padding:8px 16px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);font-weight:600}
+  .tag:hover{border-color:var(--accent);color:var(--accent)}
+  .skill{margin-bottom:18px}
+  .skill .row{display:flex;justify-content:space-between;font-weight:600;margin-bottom:6px}
+  .bar{height:10px;border-radius:999px;background:rgba(255,255,255,.1);overflow:hidden}
+  .fill{height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:width 1.2s ease}
+  .project .meta{color:var(--accent);font-weight:700;font-size:.9rem;letter-spacing:1px}
+  .contact{text-align:center;background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid rgba(0,200,83,.35);border-radius:24px;padding:44px 24px}
+  .contact p{color:var(--muted);margin:10px auto 24px;max-width:620px}
+  footer{padding:34px 0;text-align:center;color:var(--muted);border-top:1px solid rgba(255,255,255,.08)}
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.visible{opacity:1;transform:none}
+  @media(max-width:640px){.hero{padding:56px 0 44px}section{padding:42px 0}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="logo" href="#top">Shareya<span>.</span>Islam</a>
+      <div class="links">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top" class="wrap">
+  <div class="hero">
+    <img class="avatar" src="https://github.com/shareyaislam02-bot.png" alt="Shareya Islam" />
+    <div><span class="badge">DEVELOPER</span></div>
+    <h1>Hi, I'm <span class="grad">Shareya Islam</span> 👋</h1>
+    <div class="typing"><span id="typed"></span><span class="cursor"></span></div>
+    <p class="lead">Python &amp; Web Developer and Freelancer based in Bangladesh. I build automation bots, web scrapers, APIs, responsive websites, and AI voice tools — with clean code, clear communication, and fast delivery.</p>
+    <div class="cta">
+      <a class="btn primary" href="#contact">Hire Me</a>
+      <a class="btn ghost" href="https://github.com/shareyaislam02-bot" target="_blank" rel="noopener">GitHub: shareyaislam02-bot</a>
+    </div>
+  </div>
+
+  <section id="about" class="reveal">
+    <h2>About <span>Me</span></h2>
+    <p class="sub">I'm a DEVELOPER who turns ideas into reliable, efficient software. From automating repetitive business tasks to building full web applications and AI-powered voice tools, I focus on solutions that save time and deliver real results for clients.</p>
+    <div class="grid">
+      <div class="card"><div class="icon">🐍</div><h3>Python Development</h3><p>Automation scripts, bots, data processing, and backend systems with clean, documented code.</p></div>
+      <div class="card"><div class="icon">🎨</div><h3>Web Development</h3><p>Responsive HTML, CSS, and JavaScript frontends with Flask, Django, and FastAPI backends.</p></div>
+      <div class="card"><div class="icon">🤖</div><h3>Automation &amp; AI</h3><p>Web scraping, API integrations, and AI voice tools including transcription and text-to-speech.</p></div>
+    </div>
+  </section>
+
+  <section id="skills" class="reveal">
+    <h2>My <span>Skills</span></h2>
+    <p class="sub">Technologies I use to build professional solutions.</p>
+    <div class="skill"><div class="row"><span>Python</span><span>95%</span></div><div class="bar"><div class="fill" data-width="95%"></div></div></div>
+    <div class="skill"><div class="row"><span>HTML / CSS</span><span>92%</span></div><div class="bar"><div class="fill" data-width="92%"></div></div></div>
+    <div class="skill"><div class="row"><span>JavaScript</span><span>88%</span></div><div class="bar"><div class="fill" data-width="88%"></div></div></div>
+    <div class="skill"><div class="row"><span>Automation &amp; Web Scraping</span><span>94%</span></div><div class="bar"><div class="fill" data-width="94%"></div></div></div>
+    <div class="skill"><div class="row"><span>Flask / Django / FastAPI</span><span>90%</span></div><div class="bar"><div class="fill" data-width="90%"></div></div></div>
+    <div style="height:26px"></div>
+    <div class="tags">
+      <span class="tag">Python</span><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag">Flask</span><span class="tag">Django</span><span class="tag">FastAPI</span><span class="tag">Bootstrap</span><span class="tag">Tailwind CSS</span><span class="tag">Selenium</span><span class="tag">BeautifulSoup</span><span class="tag">Playwright</span><span class="tag">Pandas</span><span class="tag">REST APIs</span><span class="tag">MySQL</span><span class="tag">PostgreSQL</span><span class="tag">MongoDB</span><span class="tag">Git &amp; GitHub</span><span class="tag">Docker</span><span class="tag">Linux</span>
+    </div>
+  </section>
+
+  <section id="services" class="reveal">
+    <h2>Freelancer <span>Services</span></h2>
+    <p class="sub">Professional services available for your next project.</p>
+    <div class="grid">
+      <div class="card"><div class="icon">⚙️</div><h3>Python Automation</h3><p>Automate repetitive tasks, files, spreadsheets, and business workflows.</p></div>
+      <div class="card"><div class="icon">🕸️</div><h3>Web Scraping</h3><p>Extract data from websites and APIs into CSV, Excel, JSON, or databases.</p></div>
+      <div class="card"><div class="icon">🌐</div><h3>Website Development</h3><p>Responsive, modern websites and landing pages with HTML, CSS, and JavaScript.</p></div>
+      <div class="card"><div class="icon">💬</div><h3>Bots &amp; APIs</h3><p>Telegram and Discord bots, REST API development, and third-party integrations.</p></div>
+      <div class="card"><div class="icon">📊</div><h3>Data Processing</h3><p>Clean, transform, and analyze data with Pandas, Excel, CSV, and PDF tools.</p></div>
+      <div class="card"><div class="icon">🎙️</div><h3>AI Voice Tools</h3><p>Voice cloning, transcription, text-to-speech, and speech-to-text workflows.</p></div>
+    </div>
+  </section>
+
+  <section id="projects" class="reveal">
+    <h2>Featured <span>Projects</span></h2>
+    <p class="sub">A selection of my open-source work on GitHub.</p>
+    <div class="grid">
+      <div class="card project"><div class="meta">PYTHON • AUTOMATION</div><h3>🤖 Python Automation Bot</h3><p>A dependency-free automation bot that organizes files, cleans CSV data, checks websites, extracts emails and links, backs up folders, and more.</p><p style="margin-top:14px"><a href="https://github.com/shareyaislam02-bot/python-automation-bot" target="_blank" rel="noopener">View on GitHub →</a></p></div>
+      <div class="card project"><div class="meta">AI • VOICE</div><h3>🎙️ VoiceStudio</h3><p>Fork of an open-source, fully local ElevenLabs alternative for voice cloning, voice design, video dubbing, dictation, transcription, and audiobook creation.</p><p style="margin-top:14px"><a href="https://github.com/shareyaislam02-bot/VoiceStudio" target="_blank" rel="noopener">View on GitHub →</a></p></div>
+      <div class="card project"><div class="meta">HTML • CSS • JAVASCRIPT</div><h3>💼 Portfolio Website</h3><p>This professional portfolio website, built with HTML, CSS, and JavaScript and hosted free on GitHub Pages.</p><p style="margin-top:14px"><a href="https://github.com/shareyaislam02-bot/shareyaislam02-bot.github.io" target="_blank" rel="noopener">View on GitHub →</a></p></div>
+    </div>
+  </section>
+
+  <section id="contact" class="reveal">
+    <div class="contact">
+      <h2>Let's Work <span>Together</span></h2>
+      <p>Have a project in mind? I'm available as a Freelancer for Python, web development, automation, and AI projects. Send me a message and let's build something great!</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:shareyaislam02@gmail.com">📧 shareyaislam02@gmail.com</a>
+        <a class="btn ghost" href="https://github.com/shareyaislam02-bot" target="_blank" rel="noopener">🐙 GitHub ID: shareyaislam02-bot</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="year"></span> Shareya Islam — DEVELOPER • Freelancer • Bangladesh<br />GitHub: <a href="https://github.com/shareyaislam02-bot">shareyaislam02-bot</a> • Email: <a href="mailto:shareyaislam02@gmail.com">shareyaislam02@gmail.com</a></div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const roles = ['Python Developer 🐍','Web Developer — HTML, CSS & JavaScript','Automation & Bot Developer 🤖','Freelancer — Available for Projects','AI Voice Tools Developer 🎙️'];
+  const typed = document.getElementById('typed');
+  let role = 0, chars = 0, deleting = false;
+  function type(){
+    const word = roles[role];
+    typed.textContent = word.slice(0, chars);
+    if(!deleting && chars < word.length){ chars++; setTimeout(type, 65); }
+    else if(!deleting){ deleting = true; setTimeout(type, 1600); }
+    else if(chars > 0){ chars--; setTimeout(type, 35); }
+    else { deleting = false; role = (role + 1) % roles.length; setTimeout(type, 350); }
+  }
+  type();
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        entry.target.classList.add('visible');
+        entry.target.querySelectorAll('.fill').forEach(bar => bar.style.width = bar.dataset.width);
+      }
+    });
+  }, {threshold: 0.15});
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
